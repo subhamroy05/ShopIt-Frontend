@@ -1,7 +1,9 @@
 
 #  TechShopX-Ecomm Project
 
-
+### 🔗 Related Repositories
+- **Frontend (This Repo)**
+- **Backend:** (https://github.com/subhamroy05/ShopIt-Backend)
 
 # Install Dependencies
 
