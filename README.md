@@ -1,5 +1,5 @@
 
-#  TechShopX-Ecomm Project
+#  ShopIt-Ecomm Project
 
 
 
